@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bd1a6b30ce6094528891a2baa2ecc834",
+    "content-hash": "c462ba974202f07ac9ad7fb60a294590",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -740,12 +740,12 @@
             "version": "v5.6.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/vlucas/phpdotenv.git",
+                "url": "https://github.com/phpdotenv/phpdotenv.git",
                 "reference": "955e7815d677a3eaa7075231212f2110983adecc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vlucas/phpdotenv/zipball/955e7815d677a3eaa7075231212f2110983adecc",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/955e7815d677a3eaa7075231212f2110983adecc",
                 "reference": "955e7815d677a3eaa7075231212f2110983adecc",
                 "shasum": ""
             },
@@ -1938,13 +1938,7 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/croct-tech/coding-standard-php/zipball/cdd2d44ac4801137e52d21f27b3be22afe80144a",
                 "reference": "cdd2d44ac4801137e52d21f27b3be22afe80144a",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://croct.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "shasum": ""
             },
             "require": {
                 "php": "^8.5",
@@ -1966,25 +1960,7 @@
                     "Croct\\": "src/Croct/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Croct\\Tests\\": "tests/"
-                },
-                "files": [
-                    "vendor/squizlabs/php_codesniffer/autoload.php"
-                ]
-            },
-            "notification-url": "https://croct.repo.repman.io/downloads",
-            "scripts": {
-                "test": [
-                    "composer validate",
-                    "composer normalize --dry-run",
-                    "mkdir -p .cache",
-                    "phpcs",
-                    "phpstan analyse",
-                    "./run-sniffs-tests.sh"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "proprietary"
             ],
@@ -2004,10 +1980,11 @@
                 "standard"
             ],
             "support": {
-                "source": "https://github.com/croct-tech/coding-standard-php/tree/0.4.5",
-                "issues": "https://github.com/croct-tech/coding-standard-php/issues"
+                "issues": "https://github.com/croct-tech/coding-standard-php/issues",
+                "source": "https://github.com/croct-tech/coding-standard-php/tree/0.4.5"
             },
-            "time": "2026-05-06T14:38:44+00:00"
+            "time": "2026-05-06T14:38:44+00:00",
+            "published-time": "2026-06-03T19:11:40+00:00"
         },
         {
             "name": "danog/advanced-json-rpc",
@@ -8159,5 +8136,5 @@
     "platform-dev": {
         "ext-simplexml": "*"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
