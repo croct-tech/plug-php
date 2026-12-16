@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "412fad664a67248a6e1b43b82ebfdeb9",
+    "content-hash": "c462ba974202f07ac9ad7fb60a294590",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -1931,7 +1931,7 @@
             "version": "0.4.5",
             "source": {
                 "type": "git",
-                "url": "https://github.com/croct-tech/coding-standard-php",
+                "url": "https://github.com/croct-tech/coding-standard-php.git",
                 "reference": "cdd2d44ac4801137e52d21f27b3be22afe80144a"
             },
             "dist": {
@@ -1960,25 +1960,7 @@
                     "Croct\\": "src/Croct/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Croct\\Tests\\": "tests/"
-                },
-                "files": [
-                    "vendor/squizlabs/php_codesniffer/autoload.php"
-                ]
-            },
-            "notification-url": "https://croct.repo.repman.io/downloads",
-            "scripts": {
-                "test": [
-                    "composer validate",
-                    "composer normalize --dry-run",
-                    "mkdir -p .cache",
-                    "phpcs",
-                    "phpstan analyse",
-                    "./run-sniffs-tests.sh"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "proprietary"
             ],
@@ -1998,10 +1980,11 @@
                 "standard"
             ],
             "support": {
-                "source": "https://github.com/croct-tech/coding-standard-php/tree/0.4.5",
-                "issues": "https://github.com/croct-tech/coding-standard-php/issues"
+                "issues": "https://github.com/croct-tech/coding-standard-php/issues",
+                "source": "https://github.com/croct-tech/coding-standard-php/tree/0.4.5"
             },
-            "time": "2026-05-06T14:38:44+00:00"
+            "time": "2026-05-06T14:38:44+00:00",
+            "published-time": "2026-06-03T19:11:40+00:00"
         },
         {
             "name": "danog/advanced-json-rpc",

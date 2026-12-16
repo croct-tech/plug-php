@@ -58,13 +58,6 @@
     "nyholm/psr7": "A lightweight PSR-7/PSR-17 implementation for building requests.",
     "symfony/http-client": "An alternative PSR-18 HTTP client."
   },
-  "repositories": [
-    {
-      "type": "composer",
-      "url": "https://php.croct.tech",
-      "secure-http": true
-    }
-  ],
   "prefer-stable": true,
   "autoload": {
     "psr-4": {
