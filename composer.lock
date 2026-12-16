@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bd1a6b30ce6094528891a2baa2ecc834",
+    "content-hash": "412fad664a67248a6e1b43b82ebfdeb9",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -740,12 +740,12 @@
             "version": "v5.6.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/vlucas/phpdotenv.git",
+                "url": "https://github.com/phpdotenv/phpdotenv.git",
                 "reference": "955e7815d677a3eaa7075231212f2110983adecc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vlucas/phpdotenv/zipball/955e7815d677a3eaa7075231212f2110983adecc",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/955e7815d677a3eaa7075231212f2110983adecc",
                 "reference": "955e7815d677a3eaa7075231212f2110983adecc",
                 "shasum": ""
             },
@@ -1931,20 +1931,14 @@
             "version": "0.4.5",
             "source": {
                 "type": "git",
-                "url": "https://github.com/croct-tech/coding-standard-php.git",
+                "url": "https://github.com/croct-tech/coding-standard-php",
                 "reference": "cdd2d44ac4801137e52d21f27b3be22afe80144a"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://api.github.com/repos/croct-tech/coding-standard-php/zipball/cdd2d44ac4801137e52d21f27b3be22afe80144a",
                 "reference": "cdd2d44ac4801137e52d21f27b3be22afe80144a",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://croct.repo.repman.io/dists/%package%/%version%/%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "shasum": ""
             },
             "require": {
                 "php": "^8.5",
@@ -8159,5 +8153,5 @@
     "platform-dev": {
         "ext-simplexml": "*"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

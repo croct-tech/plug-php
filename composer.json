@@ -61,7 +61,7 @@
   "repositories": [
     {
       "type": "composer",
-      "url": "https://croct.repo.repman.io",
+      "url": "https://php.croct.tech",
       "secure-http": true
     }
   ],
